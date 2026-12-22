@@ -1,3 +1,8 @@
+---
+layout: nl
+lang: nl
+---
+
 # Privacybeleid van Little Swoops
 
 Laatst bijgewerkt: 14 december 2026
