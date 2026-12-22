@@ -1,6 +1,6 @@
 # Privacybeleid van Little Swoops
 
-Laatst bijgewerkt: 17 december 2026
+Laatst bijgewerkt: 14 december 2026
 
 Little Swoops is een tekenapp waarin een jong kind met een vinger lijnen en vormen oefent, en een ouder een overzicht ziet. De app is gemaakt en wordt verkocht door Anna Krepchenko, een zelfstandige ontwikkelaar ("wij" in dit beleid).
 
